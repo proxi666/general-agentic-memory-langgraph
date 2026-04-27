@@ -1,0 +1,153 @@
+{
+  "accuracy": 1.0,
+  "correct": 10,
+  "total": 10,
+  "ruler_score": 100.0,
+  "avg_time": 60.15963776111603,
+  "avg_memorize_time": 32.297906279563904,
+  "avg_research_time": 7.55078353881836,
+  "task_type": "niah_multikey_1",
+  "n_samples": 10,
+  "details": [
+    {
+      "prediction": "One of the special magic numbers for inconclusive-sweets is: 7907400.",
+      "integrated_memory": "One of the special magic numbers for inconclusive-sweets is: 7907400.",
+      "memorize_time": 31.67798376083374,
+      "retriever_time": 20.332995414733887,
+      "research_time": 5.879324197769165,
+      "total_time": 57.89030456542969,
+      "n_chunks": 65,
+      "n_pages": 65,
+      "ground_truth": [
+        "7907400"
+      ],
+      "correct": true
+    },
+    {
+      "prediction": "One of the special magic numbers for orange-mangle is 6304573.",
+      "integrated_memory": "One of the special magic numbers for orange-mangle is 6304573.",
+      "memorize_time": 25.784740447998047,
+      "retriever_time": 19.87154722213745,
+      "research_time": 5.215552806854248,
+      "total_time": 50.87184119224548,
+      "n_chunks": 65,
+      "n_pages": 65,
+      "ground_truth": [
+        "6304573"
+      ],
+      "correct": true
+    },
+    {
+      "prediction": "One of the special magic numbers for efficient-stamina is: 2149597.",
+      "integrated_memory": "One of the special magic numbers for efficient-stamina is: 2149597.",
+      "memorize_time": 32.432703256607056,
+      "retriever_time": 19.87222909927368,
+      "research_time": 5.739786386489868,
+      "total_time": 58.04472231864929,
+      "n_chunks": 65,
+      "n_pages": 65,
+      "ground_truth": [
+        "2149597"
+      ],
+      "correct": true
+    },
+    {
+      "prediction": "The special magic number for gullible-delight mentioned in the provided text is 6891254.",
+      "integrated_memory": "The special magic number for gullible-delight mentioned in the provided text is 6891254.",
+      "memorize_time": 28.642802476882935,
+      "retriever_time": 20.33803915977478,
+      "research_time": 6.4786601066589355,
+      "total_time": 55.45950245857239,
+      "n_chunks": 65,
+      "n_pages": 65,
+      "ground_truth": [
+        "6891254"
+      ],
+      "correct": true
+    },
+    {
+      "prediction": "One of the special magic numbers for stimulating-brown is: 4533779.",
+      "integrated_memory": "One of the special magic numbers for stimulating-brown is: 4533779.",
+      "memorize_time": 31.730316162109375,
+      "retriever_time": 20.55004072189331,
+      "research_time": 5.782852649688721,
+      "total_time": 58.06321096420288,
+      "n_chunks": 65,
+      "n_pages": 65,
+      "ground_truth": [
+        "4533779"
+      ],
+      "correct": true
+    },
+    {
+      "prediction": "One of the special magic numbers for salty-spiritual is: 1604451.",
+      "integrated_memory": "One of the special magic numbers for salty-spiritual is: 1604451.",
+      "memorize_time": 26.214315176010132,
+      "retriever_time": 20.175764799118042,
+      "research_time": 5.35514760017395,
+      "total_time": 51.74522948265076,
+      "n_chunks": 65,
+      "n_pages": 65,
+      "ground_truth": [
+        "1604451"
+      ],
+      "correct": true
+    },
+    {
+      "prediction": "One of the special magic numbers for smiling-coil is: 4188992.",
+      "integrated_memory": "One of the special magic numbers for smiling-coil is: 4188992.",
+      "memorize_time": 41.17130970954895,
+      "retriever_time": 20.369357109069824,
+      "research_time": 5.562894821166992,
+      "total_time": 67.10356307029724,
+      "n_chunks": 65,
+      "n_pages": 65,
+      "ground_truth": [
+        "4188992"
+      ],
+      "correct": true
+    },
+    {
+      "prediction": "One of the special magic numbers for handsome-lap is 3646552.",
+      "integrated_memory": "One of the special magic numbers for handsome-lap is 3646552.",
+      "memorize_time": 43.322304487228394,
+      "retriever_time": 20.579955339431763,
+      "research_time": 7.018644332885742,
+      "total_time": 70.92090559005737,
+      "n_chunks": 65,
+      "n_pages": 65,
+      "ground_truth": [
+        "3646552"
+      ],
+      "correct": true
+    },
+    {
+      "prediction": "The special magic number for scattered-prize is 2642635.",
+      "integrated_memory": "The special magic number for scattered-prize is 2642635.",
+      "memorize_time": 37.945372581481934,
+      "retriever_time": 20.537189245224,
+      "research_time": 17.949053287506104,
+      "total_time": 76.43161678314209,
+      "n_chunks": 65,
+      "n_pages": 65,
+      "ground_truth": [
+        "2642635"
+      ],
+      "correct": true
+    },
+    {
+      "prediction": "One of the special magic numbers for fascinated-divide is 1981186.",
+      "integrated_memory": "One of the special magic numbers for fascinated-divide is 1981186.",
+      "memorize_time": 24.057214736938477,
+      "retriever_time": 20.48234272003174,
+      "research_time": 10.525919198989868,
+      "total_time": 55.065481185913086,
+      "n_chunks": 65,
+      "n_pages": 65,
+      "ground_truth": [
+        "1981186"
+      ],
+      "correct": true
+    }
+  ]
+}

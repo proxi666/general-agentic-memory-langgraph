@@ -1,0 +1,51 @@
+%%{init: {'theme': 'base', 'themeVariables': { 'lineColor': '#333'}}}%%
+flowchart TB
+    subgraph Interface["Agent Interface"]
+        Q[("User Query")]:::inputNode
+    end
+    
+    subgraph Core["Core Components"]
+        subgraph RG["Research Graph"]
+            P[Planner]:::blueNode
+            S[Searcher]:::blueNode
+            I[Integrator]:::blueNode
+            R[Reflector]:::blueNode
+            REF[Refiner]:::blueNode
+            P --> S --> I --> R
+            R --> REF --> P
+        end
+        
+        subgraph RL["Retrieval Layer"]
+            BM25[BM25 Retriever]:::greenNode
+            DENSE[Dense Retriever]:::greenNode
+            IDX[Index Retriever]:::greenNode
+        end
+        
+        subgraph MG["Memorize Graph"]
+            AG[Abstract Generator]:::purpleNode
+            PC[Page Creator]:::purpleNode
+            ST[Storage]:::purpleNode
+            AG --> PC --> ST
+        end
+    end
+    
+    subgraph Persistence["Persistence Layer"]
+        PS[("Page Store")]:::dbNode
+        MS[("Memory Store")]:::dbNode
+    end
+    
+    Q --> P
+    S --> BM25
+    S --> DENSE
+    S --> IDX
+    BM25 --> PS
+    DENSE --> PS
+    IDX --> PS
+    ST --> PS
+    ST --> MS
+    
+    classDef inputNode fill:#607D8B,stroke:#37474F,color:#fff,stroke-width:2px
+    classDef blueNode fill:#2196F3,stroke:#1565C0,color:#fff,stroke-width:2px
+    classDef greenNode fill:#4CAF50,stroke:#2E7D32,color:#fff,stroke-width:2px
+    classDef purpleNode fill:#9C27B0,stroke:#6A1B9A,color:#fff,stroke-width:2px
+    classDef dbNode fill:#795548,stroke:#4E342E,color:#fff,stroke-width:2px

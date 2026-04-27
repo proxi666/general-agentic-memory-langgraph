@@ -1,0 +1,71 @@
+%%{init: {'theme': 'base', 'themeVariables': { 'lineColor': '#333'}}}%%
+classDiagram
+    class ResearchState {
+        <<TypedDict>>
+        +str original_query
+        +int max_iterations
+        +str current_query
+        +int iteration
+        +SearchPlan search_plan
+        +List~Hit~ hits
+        +str integrated_result
+        +ReflectionResult reflection
+        +List~str~ sources
+        +List~str~ memory_abstracts
+        +List~BaseMessage~ messages
+        +str extracted_answer
+        +float extraction_confidence
+    }
+    
+    class SearchPlan {
+        <<Pydantic>>
+        +List~str~ info_needs
+        +List~str~ tools
+        +List~str~ keyword_collection
+        +List~str~ vector_queries
+        +List~int~ page_index
+    }
+    
+    class Hit {
+        <<Pydantic>>
+        +str page_id
+        +str snippet
+        +float score
+        +str source
+        +Dict meta
+    }
+    
+    class ReflectionResult {
+        <<Pydantic>>
+        +bool enough
+        +str reasoning
+        +List~str~ missing_info
+        +str refined_query
+    }
+    
+    class MemorizeState {
+        <<TypedDict>>
+        +str session_id
+        +str session_content
+        +List~str~ memory_abstracts
+        +str current_memo
+        +str current_header
+        +Page page
+    }
+    
+    class Page {
+        <<Pydantic>>
+        +str page_id
+        +str header
+        +str content
+        +str session_id
+        +str created_at
+    }
+    
+    ResearchState --> SearchPlan
+    ResearchState --> Hit
+    ResearchState --> ReflectionResult
+    MemorizeState --> Page
+    
+    note for ResearchState "Reducers: hits→merge_hits, sources→merge_sources, messages→add_messages"
+    note for MemorizeState "Reducer: memory_abstracts→append_unique_abstracts"

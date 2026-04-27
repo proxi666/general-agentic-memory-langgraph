@@ -1,0 +1,143 @@
+{
+  "accuracy": 0.8,
+  "correct": 8,
+  "total": 10,
+  "ruler_score": 80.0,
+  "avg_time": 64.83724522590637,
+  "avg_memorize_time": 35.070231199264526,
+  "avg_research_time": 29.767012190818786,
+  "task_type": "niah_single_1",
+  "n_samples": 10,
+  "details": [
+    {
+      "prediction": "The special magic number for flippant-twine is 2694522.",
+      "integrated_memory": "The special magic number for flippant-twine is 2694522.",
+      "memorize_time": 42.930880308151245,
+      "research_time": 19.583159685134888,
+      "total_time": 62.51404285430908,
+      "n_chunks": 64,
+      "n_pages": 64,
+      "ground_truth": [
+        "2694522"
+      ],
+      "correct": true
+    },
+    {
+      "prediction": "The special magic number for old-snowplow is 7120868.",
+      "integrated_memory": "The special magic number for old-snowplow is 7120868.",
+      "memorize_time": 48.341882944107056,
+      "research_time": 82.40942668914795,
+      "total_time": 130.7513120174408,
+      "n_chunks": 64,
+      "n_pages": 64,
+      "ground_truth": [
+        "7120868"
+      ],
+      "correct": true
+    },
+    {
+      "prediction": "The special magic number for knowledgeable-hometown is 4514944.",
+      "integrated_memory": "The special magic number for knowledgeable-hometown is 4514944.",
+      "memorize_time": 27.122409105300903,
+      "research_time": 58.306145668029785,
+      "total_time": 85.42855620384216,
+      "n_chunks": 64,
+      "n_pages": 64,
+      "ground_truth": [
+        "4514944"
+      ],
+      "correct": true
+    },
+    {
+      "prediction": "",
+      "integrated_memory": "",
+      "memorize_time": 53.17715001106262,
+      "research_time": 24.07059383392334,
+      "total_time": 77.2477457523346,
+      "n_chunks": 64,
+      "n_pages": 64,
+      "ground_truth": [
+        "3871230"
+      ],
+      "correct": false
+    },
+    {
+      "prediction": "The special magic number for disgusted-buckle is 8755439.",
+      "integrated_memory": "The special magic number for disgusted-buckle is 8755439.",
+      "memorize_time": 27.689420700073242,
+      "research_time": 15.736860752105713,
+      "total_time": 43.42628264427185,
+      "n_chunks": 64,
+      "n_pages": 64,
+      "ground_truth": [
+        "8755439"
+      ],
+      "correct": true
+    },
+    {
+      "prediction": "The special magic number for terrible-online is 4684531.",
+      "integrated_memory": "The special magic number for terrible-online is 4684531.",
+      "memorize_time": 26.222620487213135,
+      "research_time": 24.951791286468506,
+      "total_time": 51.17441391944885,
+      "n_chunks": 64,
+      "n_pages": 64,
+      "ground_truth": [
+        "4684531"
+      ],
+      "correct": true
+    },
+    {
+      "prediction": "The special magic number for flaky-endoderm is 1538552.",
+      "integrated_memory": "The special magic number for flaky-endoderm is 1538552.",
+      "memorize_time": 24.137380361557007,
+      "research_time": 19.100200176239014,
+      "total_time": 43.23758339881897,
+      "n_chunks": 64,
+      "n_pages": 64,
+      "ground_truth": [
+        "1538552"
+      ],
+      "correct": true
+    },
+    {
+      "prediction": "The special magic number for grandiose-clave is 2110460.",
+      "integrated_memory": "The special magic number for grandiose-clave is 2110460.",
+      "memorize_time": 26.055439710617065,
+      "research_time": 19.12448501586914,
+      "total_time": 45.17992615699768,
+      "n_chunks": 64,
+      "n_pages": 64,
+      "ground_truth": [
+        "2110460"
+      ],
+      "correct": true
+    },
+    {
+      "prediction": "The special magic number for fair-yogurt mentioned in the provided text is 9375710.",
+      "integrated_memory": "The special magic number for fair-yogurt mentioned in the provided text is 9375710.",
+      "memorize_time": 20.101896286010742,
+      "research_time": 19.061223030090332,
+      "total_time": 39.16312074661255,
+      "n_chunks": 64,
+      "n_pages": 64,
+      "ground_truth": [
+        "9375710"
+      ],
+      "correct": true
+    },
+    {
+      "prediction": "",
+      "integrated_memory": "",
+      "memorize_time": 54.923232078552246,
+      "research_time": 15.3262357711792,
+      "total_time": 70.24946856498718,
+      "n_chunks": 64,
+      "n_pages": 64,
+      "ground_truth": [
+        "5443951"
+      ],
+      "correct": false
+    }
+  ]
+}

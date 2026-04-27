@@ -1,0 +1,270 @@
+{
+  "accuracy": 0.55,
+  "correct": 11,
+  "total": 20,
+  "avg_time": 78.7583371758461,
+  "task_type": "niah_single_1",
+  "n_samples": 20,
+  "details": [
+    {
+      "prediction": "1467",
+      "integrated_memory": "The special magic number is 1467.",
+      "memorize_time": 17.87757635116577,
+      "research_time": 26.11956238746643,
+      "total_time": 43.9971399307251,
+      "n_chunks": 15,
+      "n_pages": 15,
+      "ground_truth": [
+        "1467"
+      ],
+      "correct": true
+    },
+    {
+      "prediction": "2087",
+      "integrated_memory": "The special magic number is 2087.",
+      "memorize_time": 11.752232074737549,
+      "research_time": 21.81814217567444,
+      "total_time": 33.57037544250488,
+      "n_chunks": 12,
+      "n_pages": 12,
+      "ground_truth": [
+        "2087"
+      ],
+      "correct": true
+    },
+    {
+      "prediction": "8031",
+      "integrated_memory": "The special magic number is 8031.",
+      "memorize_time": 16.769184112548828,
+      "research_time": 25.698700189590454,
+      "total_time": 42.46788573265076,
+      "n_chunks": 14,
+      "n_pages": 14,
+      "ground_truth": [
+        "8031"
+      ],
+      "correct": true
+    },
+    {
+      "prediction": "None",
+      "integrated_memory": "A special magic number is hidden within the following text. Make sure to memorize it. I will quiz you about the number afterwards.",
+      "memorize_time": 13.807575225830078,
+      "research_time": 76.49627327919006,
+      "total_time": 90.30384969711304,
+      "n_chunks": 12,
+      "n_pages": 12,
+      "ground_truth": [
+        "8092"
+      ],
+      "correct": false
+    },
+    {
+      "prediction": "None",
+      "integrated_memory": "A special magic number is hidden within the following text. Make sure to memorize it. I will quiz you about the number afterwards.",
+      "memorize_time": 22.823174953460693,
+      "research_time": 81.60704255104065,
+      "total_time": 104.43021869659424,
+      "n_chunks": 18,
+      "n_pages": 18,
+      "ground_truth": [
+        "9986"
+      ],
+      "correct": false
+    },
+    {
+      "prediction": "9456",
+      "integrated_memory": "The special magic number is 9456.",
+      "memorize_time": 11.352973461151123,
+      "research_time": 22.624744653701782,
+      "total_time": 33.97771978378296,
+      "n_chunks": 10,
+      "n_pages": 10,
+      "ground_truth": [
+        "9456"
+      ],
+      "correct": true
+    },
+    {
+      "prediction": "9087",
+      "integrated_memory": "The special magic number is 9087.",
+      "memorize_time": 15.62912130355835,
+      "research_time": 193.4708981513977,
+      "total_time": 209.1000201702118,
+      "n_chunks": 15,
+      "n_pages": 15,
+      "ground_truth": [
+        "9087"
+      ],
+      "correct": true
+    },
+    {
+      "prediction": "None",
+      "integrated_memory": "A special magic number is hidden within the following text.",
+      "memorize_time": 72.67791295051575,
+      "research_time": 142.13296008110046,
+      "total_time": 214.81087398529053,
+      "n_chunks": 16,
+      "n_pages": 16,
+      "ground_truth": [
+        "3686"
+      ],
+      "correct": false
+    },
+    {
+      "prediction": "None",
+      "integrated_memory": "A special magic number is hidden within the following text. Make sure to memorize it. I will quiz you about the number afterwards.",
+      "memorize_time": 48.11588478088379,
+      "research_time": 131.47868371009827,
+      "total_time": 179.59457063674927,
+      "n_chunks": 18,
+      "n_pages": 18,
+      "ground_truth": [
+        "7360"
+      ],
+      "correct": false
+    },
+    {
+      "prediction": "4933",
+      "integrated_memory": "The special magic number is 4933.",
+      "memorize_time": 12.796411275863647,
+      "research_time": 31.22998046875,
+      "total_time": 44.02639603614807,
+      "n_chunks": 18,
+      "n_pages": 18,
+      "ground_truth": [
+        "4933"
+      ],
+      "correct": true
+    },
+    {
+      "prediction": "9024",
+      "integrated_memory": "The special magic number is 9024.",
+      "memorize_time": 12.263929605484009,
+      "research_time": 31.565239429473877,
+      "total_time": 43.8291699886322,
+      "n_chunks": 18,
+      "n_pages": 18,
+      "ground_truth": [
+        "9024"
+      ],
+      "correct": true
+    },
+    {
+      "prediction": "3478",
+      "integrated_memory": "The special magic number is 3478.",
+      "memorize_time": 10.502617359161377,
+      "research_time": 24.275299072265625,
+      "total_time": 34.777918100357056,
+      "n_chunks": 13,
+      "n_pages": 13,
+      "ground_truth": [
+        "3478"
+      ],
+      "correct": true
+    },
+    {
+      "prediction": "4933",
+      "integrated_memory": "The special magic number is 4933.",
+      "memorize_time": 11.02880859375,
+      "research_time": 25.077719688415527,
+      "total_time": 36.10652995109558,
+      "n_chunks": 15,
+      "n_pages": 15,
+      "ground_truth": [
+        "4933"
+      ],
+      "correct": true
+    },
+    {
+      "prediction": "None",
+      "integrated_memory": "A special magic number is hidden within the following text. ",
+      "memorize_time": 12.47322678565979,
+      "research_time": 75.66691565513611,
+      "total_time": 88.1401436328888,
+      "n_chunks": 17,
+      "n_pages": 17,
+      "ground_truth": [
+        "1974"
+      ],
+      "correct": false
+    },
+    {
+      "prediction": "None",
+      "integrated_memory": "A special magic number is hidden within the text. ",
+      "memorize_time": 10.628719329833984,
+      "research_time": 55.68031716346741,
+      "total_time": 66.30903768539429,
+      "n_chunks": 13,
+      "n_pages": 13,
+      "ground_truth": [
+        "2020"
+      ],
+      "correct": false
+    },
+    {
+      "prediction": "None",
+      "integrated_memory": "A special magic number is hidden within the following text. Make sure to memorize it. I will quiz you about the number afterwards.",
+      "memorize_time": 12.724300622940063,
+      "research_time": 69.00877380371094,
+      "total_time": 81.73307538032532,
+      "n_chunks": 17,
+      "n_pages": 17,
+      "ground_truth": [
+        "4637"
+      ],
+      "correct": false
+    },
+    {
+      "prediction": "6901",
+      "integrated_memory": "The special magic number is 6901.",
+      "memorize_time": 12.443031549453735,
+      "research_time": 28.34912085533142,
+      "total_time": 40.79215431213379,
+      "n_chunks": 15,
+      "n_pages": 15,
+      "ground_truth": [
+        "6901"
+      ],
+      "correct": true
+    },
+    {
+      "prediction": "2143",
+      "integrated_memory": "The special magic number is 2143.",
+      "memorize_time": 7.275532960891724,
+      "research_time": 21.57572364807129,
+      "total_time": 28.851258039474487,
+      "n_chunks": 10,
+      "n_pages": 10,
+      "ground_truth": [
+        "2143"
+      ],
+      "correct": true
+    },
+    {
+      "prediction": "A special magic number is hidden within the text.",
+      "integrated_memory": "A special magic number is hidden within the text.",
+      "memorize_time": 13.493823528289795,
+      "research_time": 68.1814112663269,
+      "total_time": 81.67523622512817,
+      "n_chunks": 17,
+      "n_pages": 17,
+      "ground_truth": [
+        "2219"
+      ],
+      "correct": false
+    },
+    {
+      "prediction": "None",
+      "integrated_memory": "A special magic number is hidden within the following text. A special magic number is hidden within the text.",
+      "memorize_time": 9.224799156188965,
+      "research_time": 67.44836950302124,
+      "total_time": 76.67317008972168,
+      "n_chunks": 10,
+      "n_pages": 10,
+      "ground_truth": [
+        "7656"
+      ],
+      "correct": false
+    }
+  ]
+}

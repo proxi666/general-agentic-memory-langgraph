@@ -1,0 +1,18 @@
+%%{init: {'theme': 'base', 'themeVariables': { 'primaryColor': '#9C27B0', 'primaryTextColor': '#fff', 'primaryBorderColor': '#6A1B9A', 'lineColor': '#333', 'secondaryColor': '#F3E5F5', 'tertiaryColor': '#fff'}}}%%
+flowchart LR
+    subgraph MemorizeState["MemorizeState"]
+        START([START]):::startNode
+        AG["generate_abstract<br/>(Abstract Generator)"]:::purpleNode
+        CP["create_page<br/>(Page Creator)"]:::purpleNode
+        SP["store_page<br/>(Storage & Index Update)"]:::purpleNode
+        END_NODE([END]):::endNode
+        
+        START --> AG
+        AG --> CP
+        CP --> SP
+        SP --> END_NODE
+    end
+    
+    classDef startNode fill:#4CAF50,stroke:#2E7D32,color:#fff,stroke-width:2px
+    classDef endNode fill:#F44336,stroke:#C62828,color:#fff,stroke-width:2px
+    classDef purpleNode fill:#9C27B0,stroke:#6A1B9A,color:#fff,stroke-width:2px

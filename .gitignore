@@ -1,0 +1,43 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+build/
+dist/
+.venv/
+venv/
+
+# Local configuration and runtime state
+.env
+.env.*
+!.env.example
+.gam_runtime/
+.local/
+
+# Large or private local artifacts
+*.pdf
+GAM.txt
+paper_content.txt
+research*.md
+writer_guide.md
+sid resume*
+torch
+gam/
+
+# Generated benchmark payloads
+gam_langgraph/benchmark/data/ruler_*/
+gam_langgraph/benchmark/logs*/
+gam_langgraph/benchmark/tmp_*/
+gam_langgraph/benchmark/RULER/
+*.jsonl.tmp
+*.log
+
+# Editors and OS files
+.DS_Store
+.vscode/
+.idea/

@@ -1,0 +1,142 @@
+{
+  "accuracy": 1.0,
+  "correct": 10,
+  "total": 10,
+  "avg_time": 366.4784922122955,
+  "avg_memorize_time": 335.1802843093872,
+  "avg_research_time": 31.298207235336303,
+  "task_type": "niah_single_1",
+  "n_samples": 10,
+  "details": [
+    {
+      "prediction": "One of the special magic numbers for garlandwise is: 2694522.",
+      "integrated_memory": "One of the special magic numbers for garlandwise is: 2694522.",
+      "memorize_time": 336.491322517395,
+      "research_time": 32.70037484169006,
+      "total_time": 369.19169878959656,
+      "n_chunks": 65,
+      "n_pages": 65,
+      "ground_truth": [
+        "2694522"
+      ],
+      "correct": true
+    },
+    {
+      "prediction": "One of the special magic numbers for pyrrolic is: 7120868.",
+      "integrated_memory": "One of the special magic numbers for pyrrolic is: 7120868.",
+      "memorize_time": 327.5777714252472,
+      "research_time": 30.610678672790527,
+      "total_time": 358.1884503364563,
+      "n_chunks": 65,
+      "n_pages": 65,
+      "ground_truth": [
+        "7120868"
+      ],
+      "correct": true
+    },
+    {
+      "prediction": "One of the special magic numbers for microspecies is: 4514944.",
+      "integrated_memory": "One of the special magic numbers for microspecies is: 4514944.",
+      "memorize_time": 350.203253030777,
+      "research_time": 32.71683931350708,
+      "total_time": 382.9200928211212,
+      "n_chunks": 65,
+      "n_pages": 65,
+      "ground_truth": [
+        "4514944"
+      ],
+      "correct": true
+    },
+    {
+      "prediction": "One of the special magic numbers for tessular is 3871230.",
+      "integrated_memory": "One of the special magic numbers for tessular is 3871230.",
+      "memorize_time": 342.7862010002136,
+      "research_time": 32.51605796813965,
+      "total_time": 375.302259683609,
+      "n_chunks": 65,
+      "n_pages": 65,
+      "ground_truth": [
+        "3871230"
+      ],
+      "correct": true
+    },
+    {
+      "prediction": "One of the special magic numbers for dilis is 8755439.",
+      "integrated_memory": "One of the special magic numbers for dilis is 8755439.",
+      "memorize_time": 339.00591707229614,
+      "research_time": 31.613985061645508,
+      "total_time": 370.6199028491974,
+      "n_chunks": 65,
+      "n_pages": 65,
+      "ground_truth": [
+        "8755439"
+      ],
+      "correct": true
+    },
+    {
+      "prediction": "One of the special magic numbers for unblazoned is 4684531.",
+      "integrated_memory": "One of the special magic numbers for unblazoned is 4684531.",
+      "memorize_time": 337.001900434494,
+      "research_time": 30.935147762298584,
+      "total_time": 367.93704867362976,
+      "n_chunks": 65,
+      "n_pages": 65,
+      "ground_truth": [
+        "4684531"
+      ],
+      "correct": true
+    },
+    {
+      "prediction": "One of the special magic numbers for fungaceous is 1538552.",
+      "integrated_memory": "One of the special magic numbers for fungaceous is 1538552.",
+      "memorize_time": 323.0533187389374,
+      "research_time": 30.828836917877197,
+      "total_time": 353.8821563720703,
+      "n_chunks": 65,
+      "n_pages": 65,
+      "ground_truth": [
+        "1538552"
+      ],
+      "correct": true
+    },
+    {
+      "prediction": "One of the special magic numbers for hypersthenic is 2110460.",
+      "integrated_memory": "One of the special magic numbers for hypersthenic is 2110460.",
+      "memorize_time": 344.4656240940094,
+      "research_time": 30.719939947128296,
+      "total_time": 375.185564994812,
+      "n_chunks": 65,
+      "n_pages": 65,
+      "ground_truth": [
+        "2110460"
+      ],
+      "correct": true
+    },
+    {
+      "prediction": "One of the special magic numbers for fertil is 9375710.",
+      "integrated_memory": "One of the special magic numbers for fertil is 9375710.",
+      "memorize_time": 331.0155005455017,
+      "research_time": 30.140987157821655,
+      "total_time": 361.15648794174194,
+      "n_chunks": 65,
+      "n_pages": 65,
+      "ground_truth": [
+        "9375710"
+      ],
+      "correct": true
+    },
+    {
+      "prediction": "One of the special magic numbers for cumulose is: 5443951.",
+      "integrated_memory": "One of the special magic numbers for cumulose is: 5443951.",
+      "memorize_time": 320.2020342350006,
+      "research_time": 30.199224710464478,
+      "total_time": 350.4012596607208,
+      "n_chunks": 65,
+      "n_pages": 65,
+      "ground_truth": [
+        "5443951"
+      ],
+      "correct": true
+    }
+  ]
+}

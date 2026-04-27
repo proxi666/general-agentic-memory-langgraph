@@ -1,0 +1,193 @@
+{
+  "accuracy": 0.0,
+  "correct": 0,
+  "total": 10,
+  "ruler_score": 0.0,
+  "avg_time": 10.52280158996582,
+  "avg_memorize_time": 0.13935432434082032,
+  "avg_research_time": 10.376938009262085,
+  "task_type": "vt",
+  "n_samples": 10,
+  "details": [
+    {
+      "prediction": "",
+      "integrated_memory": "",
+      "memorize_time": 0.21330976486206055,
+      "retriever_time": 0.0647428035736084,
+      "research_time": 9.902122735977173,
+      "total_time": 10.180176496505737,
+      "n_chunks": 65,
+      "n_pages": 0,
+      "ground_truth": [
+        "CYQVS",
+        "LTZHV",
+        "NMLTG",
+        "WVCWG",
+        "MPJAW"
+      ],
+      "correct": false
+    },
+    {
+      "prediction": "",
+      "integrated_memory": "",
+      "memorize_time": 0.14095425605773926,
+      "retriever_time": 3.075599670410156e-05,
+      "research_time": 10.327373266220093,
+      "total_time": 10.468358993530273,
+      "n_chunks": 65,
+      "n_pages": 0,
+      "ground_truth": [
+        "FRHPM",
+        "NLTIS",
+        "HGDFD",
+        "NTEFM",
+        "SZNHC"
+      ],
+      "correct": false
+    },
+    {
+      "prediction": "",
+      "integrated_memory": "",
+      "memorize_time": 0.13045811653137207,
+      "retriever_time": 2.6702880859375e-05,
+      "research_time": 8.940609455108643,
+      "total_time": 9.071094989776611,
+      "n_chunks": 65,
+      "n_pages": 0,
+      "ground_truth": [
+        "GWCBM",
+        "PRDVY",
+        "CGOKP",
+        "QUJXH",
+        "PLOBY"
+      ],
+      "correct": false
+    },
+    {
+      "prediction": "",
+      "integrated_memory": "",
+      "memorize_time": 0.1398305892944336,
+      "retriever_time": 3.337860107421875e-05,
+      "research_time": 11.29797625541687,
+      "total_time": 11.437841653823853,
+      "n_chunks": 65,
+      "n_pages": 0,
+      "ground_truth": [
+        "QRYLO",
+        "QXVBE",
+        "HTOHD",
+        "RSYNM",
+        "CBLIG"
+      ],
+      "correct": false
+    },
+    {
+      "prediction": "",
+      "integrated_memory": "",
+      "memorize_time": 0.12433266639709473,
+      "retriever_time": 4.887580871582031e-05,
+      "research_time": 10.943262577056885,
+      "total_time": 11.067644834518433,
+      "n_chunks": 65,
+      "n_pages": 0,
+      "ground_truth": [
+        "RWISH",
+        "YVOLI",
+        "IZKNZ",
+        "ROKEJ",
+        "TQTFO"
+      ],
+      "correct": false
+    },
+    {
+      "prediction": "",
+      "integrated_memory": "",
+      "memorize_time": 0.12427496910095215,
+      "retriever_time": 3.1948089599609375e-05,
+      "research_time": 10.21007513999939,
+      "total_time": 10.33438229560852,
+      "n_chunks": 65,
+      "n_pages": 0,
+      "ground_truth": [
+        "ZICVC",
+        "XADWZ",
+        "BUGQK",
+        "CIRNY",
+        "QXMOQ"
+      ],
+      "correct": false
+    },
+    {
+      "prediction": "",
+      "integrated_memory": "",
+      "memorize_time": 0.14618539810180664,
+      "retriever_time": 4.458427429199219e-05,
+      "research_time": 11.118886470794678,
+      "total_time": 11.265117168426514,
+      "n_chunks": 65,
+      "n_pages": 0,
+      "ground_truth": [
+        "ECWQG",
+        "XDLGG",
+        "AUXRE",
+        "LIPQL",
+        "GVFKM"
+      ],
+      "correct": false
+    },
+    {
+      "prediction": "",
+      "integrated_memory": "",
+      "memorize_time": 0.12570977210998535,
+      "retriever_time": 2.86102294921875e-05,
+      "research_time": 10.619943141937256,
+      "total_time": 10.745682001113892,
+      "n_chunks": 65,
+      "n_pages": 0,
+      "ground_truth": [
+        "UFEGT",
+        "TRDCQ",
+        "BUAJD",
+        "XIKFU",
+        "WJNHE"
+      ],
+      "correct": false
+    },
+    {
+      "prediction": "",
+      "integrated_memory": "",
+      "memorize_time": 0.12327790260314941,
+      "retriever_time": 4.506111145019531e-05,
+      "research_time": 9.377929449081421,
+      "total_time": 9.5012526512146,
+      "n_chunks": 65,
+      "n_pages": 0,
+      "ground_truth": [
+        "PVYCG",
+        "AWOXF",
+        "BVXHK",
+        "DYHMC",
+        "XDLRT"
+      ],
+      "correct": false
+    },
+    {
+      "prediction": "",
+      "integrated_memory": "",
+      "memorize_time": 0.12520980834960938,
+      "retriever_time": 5.245208740234375e-05,
+      "research_time": 11.031201601028442,
+      "total_time": 11.15646481513977,
+      "n_chunks": 65,
+      "n_pages": 0,
+      "ground_truth": [
+        "HZYVC",
+        "FQZBI",
+        "ZUFVO",
+        "PVGUU",
+        "PHZZO"
+      ],
+      "correct": false
+    }
+  ]
+}

@@ -1,0 +1,36 @@
+%%{init: {'theme': 'base', 'themeVariables': { 'lineColor': '#333'}}}%%
+flowchart LR
+    subgraph Original["Original GAM (Imperative)"]
+        direction TB
+        LOOP["research() while loop"]:::orangeNode
+        P1["_planning()"]:::orangeNode
+        S1["_search()"]:::orangeNode
+        I1["_integrate()"]:::orangeNode
+        R1["_reflection()"]:::orangeNode
+        
+        LOOP --> P1
+        P1 --> S1
+        S1 --> I1
+        I1 --> R1
+        R1 -->|"max_iters"| P1
+    end
+    
+    Original -->|"TRANSFORMATION"| LangGraph
+    
+    subgraph LangGraph["LangGraph GAM (State Machine)"]
+        direction TB
+        P2[Planner Node]:::blueNode
+        S2[Searcher Node]:::blueNode
+        I2[Integrator Node]:::blueNode
+        R2[Reflector Node]:::blueNode
+        REF2[Refiner Node]:::blueNode
+        
+        P2 --> S2
+        S2 --> I2
+        I2 --> R2
+        R2 -->|"should_continue()"| REF2
+        REF2 --> P2
+    end
+    
+    classDef orangeNode fill:#FF9800,stroke:#E65100,color:#fff,stroke-width:2px
+    classDef blueNode fill:#2196F3,stroke:#1565C0,color:#fff,stroke-width:2px

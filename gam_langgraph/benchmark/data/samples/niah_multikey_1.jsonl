@@ -1,0 +1,1 @@
+{"task_type":"niah_multikey_1","context":"Session A maps user alpha to token frost. Session B maps user beta to token ember. Session C maps user gamma to token tide.","question":"What token is mapped to user beta?","outputs":["ember"]}

@@ -1,0 +1,1 @@
+{"task_type":"vt","context":"Filler text about memory systems.\nVAR_Q = 9988.\nMore filler text.\nVAR_W = VAR_Q.\nVAR_R = VAR_W.","question":"Find all variables that are assigned the value 9988.","outputs":["VAR_Q","VAR_W","VAR_R"]}

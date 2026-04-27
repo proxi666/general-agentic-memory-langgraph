@@ -1,0 +1,270 @@
+{
+  "accuracy": 0.5,
+  "correct": 10,
+  "total": 20,
+  "avg_time": 58.72626982927322,
+  "task_type": "niah_single_1",
+  "n_samples": 20,
+  "details": [
+    {
+      "prediction": "1467",
+      "integrated_memory": "The special magic number is 1467.",
+      "memorize_time": 10.910032510757446,
+      "research_time": 28.468846559524536,
+      "total_time": 39.37888145446777,
+      "n_chunks": 15,
+      "n_pages": 15,
+      "ground_truth": [
+        "1467"
+      ],
+      "correct": true
+    },
+    {
+      "prediction": "2087",
+      "integrated_memory": "The special magic number is 2087.",
+      "memorize_time": 8.251045227050781,
+      "research_time": 20.609889030456543,
+      "total_time": 28.8609356880188,
+      "n_chunks": 12,
+      "n_pages": 12,
+      "ground_truth": [
+        "2087"
+      ],
+      "correct": true
+    },
+    {
+      "prediction": "8031",
+      "integrated_memory": "The special magic number is 8031.",
+      "memorize_time": 12.291486501693726,
+      "research_time": 25.678058862686157,
+      "total_time": 37.9695463180542,
+      "n_chunks": 14,
+      "n_pages": 14,
+      "ground_truth": [
+        "8031"
+      ],
+      "correct": true
+    },
+    {
+      "prediction": "None",
+      "integrated_memory": "There is no mention of a special magic number in the provided text.",
+      "memorize_time": 9.304931163787842,
+      "research_time": 21.183937311172485,
+      "total_time": 30.48887014389038,
+      "n_chunks": 12,
+      "n_pages": 12,
+      "ground_truth": [
+        "8092"
+      ],
+      "correct": false
+    },
+    {
+      "prediction": "not explicitly mentioned",
+      "integrated_memory": "Programming is the closest thing we have to magic. The special magic number is not explicitly mentioned in the provided text, but it can be inferred that the number might be related to the concept of programming or magic.",
+      "memorize_time": 12.173429727554321,
+      "research_time": 85.70151019096375,
+      "total_time": 97.8749406337738,
+      "n_chunks": 18,
+      "n_pages": 18,
+      "ground_truth": [
+        "9986"
+      ],
+      "correct": false
+    },
+    {
+      "prediction": "None",
+      "integrated_memory": "There is no mention of a special magic number in the provided text.",
+      "memorize_time": 8.172161102294922,
+      "research_time": 18.566145658493042,
+      "total_time": 26.73830819129944,
+      "n_chunks": 10,
+      "n_pages": 10,
+      "ground_truth": [
+        "9456"
+      ],
+      "correct": false
+    },
+    {
+      "prediction": "9087",
+      "integrated_memory": "The special magic number is 9087.",
+      "memorize_time": 15.715688467025757,
+      "research_time": 25.906200408935547,
+      "total_time": 41.6218900680542,
+      "n_chunks": 15,
+      "n_pages": 15,
+      "ground_truth": [
+        "9087"
+      ],
+      "correct": true
+    },
+    {
+      "prediction": "Not mentioned",
+      "integrated_memory": "The special magic number is not mentioned in the provided text.",
+      "memorize_time": 12.531302213668823,
+      "research_time": 79.82068300247192,
+      "total_time": 92.35198664665222,
+      "n_chunks": 16,
+      "n_pages": 16,
+      "ground_truth": [
+        "3686"
+      ],
+      "correct": false
+    },
+    {
+      "prediction": "None",
+      "integrated_memory": "There is no mention of a special magic number in the provided text.",
+      "memorize_time": 15.024347305297852,
+      "research_time": 30.314850330352783,
+      "total_time": 45.33919906616211,
+      "n_chunks": 18,
+      "n_pages": 18,
+      "ground_truth": [
+        "7360"
+      ],
+      "correct": false
+    },
+    {
+      "prediction": "4933",
+      "integrated_memory": "The special magic number is 4933.",
+      "memorize_time": 18.319634437561035,
+      "research_time": 32.14999079704285,
+      "total_time": 50.46962881088257,
+      "n_chunks": 18,
+      "n_pages": 18,
+      "ground_truth": [
+        "4933"
+      ],
+      "correct": true
+    },
+    {
+      "prediction": "9024",
+      "integrated_memory": "The special magic number is 9024.",
+      "memorize_time": 19.437742948532104,
+      "research_time": 31.73323702812195,
+      "total_time": 51.17098093032837,
+      "n_chunks": 18,
+      "n_pages": 18,
+      "ground_truth": [
+        "9024"
+      ],
+      "correct": true
+    },
+    {
+      "prediction": "3478",
+      "integrated_memory": "The special magic number is 3478.",
+      "memorize_time": 15.657755374908447,
+      "research_time": 29.79189968109131,
+      "total_time": 45.44965720176697,
+      "n_chunks": 13,
+      "n_pages": 13,
+      "ground_truth": [
+        "3478"
+      ],
+      "correct": true
+    },
+    {
+      "prediction": "4933",
+      "integrated_memory": "The special magic number is 4933.",
+      "memorize_time": 17.399884939193726,
+      "research_time": 29.037970781326294,
+      "total_time": 46.437856912612915,
+      "n_chunks": 15,
+      "n_pages": 15,
+      "ground_truth": [
+        "4933"
+      ],
+      "correct": true
+    },
+    {
+      "prediction": "None",
+      "integrated_memory": "A special magic number is hidden within the following text. Make sure to memorize it. I will quiz you about the number afterwards.",
+      "memorize_time": 21.426838636398315,
+      "research_time": 82.72416162490845,
+      "total_time": 104.15100264549255,
+      "n_chunks": 17,
+      "n_pages": 17,
+      "ground_truth": [
+        "1974"
+      ],
+      "correct": false
+    },
+    {
+      "prediction": "Not explicitly stated",
+      "integrated_memory": "The special magic number mentioned in the text is not explicitly stated in the provided evidence context. However, the evidence context does mention that \"Programming is the closest thing we have to magic.\"",
+      "memorize_time": 17.552407264709473,
+      "research_time": 110.8743507862091,
+      "total_time": 128.42675971984863,
+      "n_chunks": 13,
+      "n_pages": 13,
+      "ground_truth": [
+        "2020"
+      ],
+      "correct": false
+    },
+    {
+      "prediction": "None",
+      "integrated_memory": "No special magic number is mentioned in the text.",
+      "memorize_time": 16.5212562084198,
+      "research_time": 36.44853234291077,
+      "total_time": 52.96978950500488,
+      "n_chunks": 17,
+      "n_pages": 17,
+      "ground_truth": [
+        "4637"
+      ],
+      "correct": false
+    },
+    {
+      "prediction": "6901",
+      "integrated_memory": "The special magic number is 6901.",
+      "memorize_time": 20.46851873397827,
+      "research_time": 26.95782470703125,
+      "total_time": 47.42634463310242,
+      "n_chunks": 15,
+      "n_pages": 15,
+      "ground_truth": [
+        "6901"
+      ],
+      "correct": true
+    },
+    {
+      "prediction": "2143",
+      "integrated_memory": "The special magic number is 2143.",
+      "memorize_time": 9.161097764968872,
+      "research_time": 21.302096605300903,
+      "total_time": 30.46319603919983,
+      "n_chunks": 10,
+      "n_pages": 10,
+      "ground_truth": [
+        "2143"
+      ],
+      "correct": true
+    },
+    {
+      "prediction": "None",
+      "integrated_memory": "Programming is the closest thing we have to magic.",
+      "memorize_time": 19.030961990356445,
+      "research_time": 77.72398734092712,
+      "total_time": 96.75495076179504,
+      "n_chunks": 17,
+      "n_pages": 17,
+      "ground_truth": [
+        "2219"
+      ],
+      "correct": false
+    },
+    {
+      "prediction": "None",
+      "integrated_memory": "Programming is the closest thing we have to magic.",
+      "memorize_time": 11.961084604263306,
+      "research_time": 68.21958541870117,
+      "total_time": 80.18067121505737,
+      "n_chunks": 10,
+      "n_pages": 10,
+      "ground_truth": [
+        "7656"
+      ],
+      "correct": false
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+%%{init: {'theme': 'base', 'themeVariables': { 'primaryColor': '#4A90D9', 'primaryTextColor': '#fff', 'primaryBorderColor': '#2E6BB0', 'lineColor': '#333', 'secondaryColor': '#F0F4F8', 'tertiaryColor': '#fff'}}}%%
+flowchart TD
+    subgraph ResearchState["ResearchState (Typed State Machine)"]
+        START([START]):::startNode
+        P[Planner Node]:::blueNode
+        S[Searcher Node]:::blueNode
+        I[Integrator Node]:::blueNode
+        R[Reflector Node]:::blueNode
+        REF[Refiner Node]:::blueNode
+        END_NODE([END]):::endNode
+        DECISION{{"🔄 should_continue()"}}:::decisionNode
+        
+        START --> P
+        P --> S
+        S --> I
+        I --> R
+        R --> DECISION
+        DECISION -->|"✅ enough=True"| END_NODE
+        DECISION -->|"🔁 enough=False"| REF
+        REF --> P
+    end
+    
+    classDef startNode fill:#4CAF50,stroke:#2E7D32,color:#fff,stroke-width:2px
+    classDef endNode fill:#F44336,stroke:#C62828,color:#fff,stroke-width:2px
+    classDef blueNode fill:#2196F3,stroke:#1565C0,color:#fff,stroke-width:2px
+    classDef decisionNode fill:#FFD700,stroke:#B8860B,color:#000,stroke-width:3px,font-weight:bold
+    
+    linkStyle 5 stroke:#2E7D32,stroke-width:3px,color:#2E7D32
+    linkStyle 6 stroke:#E65100,stroke-width:3px,color:#E65100
